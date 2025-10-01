@@ -1,0 +1,90 @@
+
+.main-content {
+  /* background-color: lightblue; */
+  border-right: 1px solid gray;
+  height: 100%;
+  width: 32em;
+  font-weight: 500;
+}
+
+.headers {
+  height: 2.5em;
+  border-bottom: 1px solid black;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.headers div {
+  padding: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+  font-size: 1em;
+}
+
+.headers div:hover {
+  background-color: lightgray;
+}
+
+.content-post-banner {
+  height: 5em;
+  border-bottom: 1px solid gray;
+  display: flex;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  margin-top: 0.7em;
+}
+
+.content-banner-img {
+  margin-left: 0.8em;
+  height: 2.3em;
+  width: 2.3em;
+  border-radius: 2.3em;
+  background-color: gray;
+}
+
+.content-banner-img img {
+  height: 100%;
+  width: 100%;
+  border-radius: 50%;
+}
+
+.banner-info {
+  margin-top: 0.7em;
+  margin-left: 0.2em;
+  height: 20px;
+  width: 80%;
+  display: flex;
+  align-items: center;
+  /* background-color: lightblue; */
+}
+
+.banner-username {
+  margin-left: 0.3em;
+}
+
+.banner-name {
+  margin-left: 0.5em;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 500;
+  color: gray;
+}
+
+.banner-post-btn {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  text-align: center;
+  margin-bottom: 1em;
+  margin-right: 1em;
+}
+
+.banner-post-btn button {
+  font-weight: 400;
+  color: #fff;
+  padding: 8px 12px 8px 12px;
+  background-color: rgb(32, 169, 255);
+  border: none;
+  border-radius: 20px;
+}

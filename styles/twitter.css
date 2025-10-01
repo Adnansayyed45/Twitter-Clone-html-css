@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  padding-left: 1em;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.sidebar {
+  /* background-color: lightblue; */
+  /* height: 100%; */
+  padding: 7px;
+  width: 12em;
+  border-right: 1px solid gray;
+}
+
+.logo {
+  display: flex;
+  justify-content: center;
+  font-size: 24px;
+  padding: 12px;
+}
+
+.logo svg {
+  height: 2em;
+  width: 2em;
+}
+
+.nav-item {
+  /* background-color: pink; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+.nav-item:hover {
+  background-color: lightgray;
+  cursor: pointer;
+}
+
+.NAV-ICON-TEXT {
+  /* background-color: firebrick; */
+  width: 10em;
+  display: flex;
+  text-align: center;
+}
+
+.NAV-ICON-TEXT,
+.nav-icon {
+  height: 24px;
+  margin-right: 8px;
+}
+
+.tweet-btn {
+    background-color: #1d9bf0;
+    color: white;
+    border: none;
+    border-radius: 29px;
+    padding: 1em 5em;
+    font-size: 17px;
+    font-weight: 700;
+    margin-top: 16px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.tweet-btn:hover {
+    background-color: #1a8cd8;
+}
+
+.profile-section{
+    margin-top:5em;
+    padding: 0.8em;
+    display: flex;
+    justify-content: space-around;
+    border: 1px solid gray;
+    border-radius: 20px;
+}
+
+.profile-img{
+    margin-right: 5px;
+    background-color: gray;
+    height: 1.8em;
+    width: 1.8em;
+    border-radius: 2em;
+}
+
+.image{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 2em;
+}
+
+.name{
+    font-size: 0.8em;
+}
+.username{
+    font-size: 0.8em;
+}
+
+.more-icon{
+    height: 1em;
+    width: 1em;
+}
